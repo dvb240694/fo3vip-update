@@ -1,4 +1,4 @@
 {
-  "ver": "1.0.9",
-  "notes": "Thêm Cấp đích +1: chỉ mua thẻ +1 (và +2 nếu bật mua tắt) cho đủ số lượng, không ép."
+  "ver": "1.1.0",
+  "notes": "Sửa lỗi Cấp đích +1: trước đây chọn +1 bấm bắt đầu vẫn tự ép lên +2. Nay để +1 thì tool CHỈ mua thẻ +1 (và +2 nếu bật mua tắt) cho đủ số lượng rồi dừng, không ép."
 }
