@@ -1,4 +1,4 @@
 {
-  "ver": "1.0.8",
-  "notes": "Thêm tự cập nhật qua GitHub, thống kê kho thẻ, đếm tổng EP; sửa luật dọn kho và mua tắt."
+  "ver": "1.0.9",
+  "notes": "Thêm Cấp đích +1: chỉ mua thẻ +1 (và +2 nếu bật mua tắt) cho đủ số lượng, không ép."
 }
