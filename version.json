@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.1",
-  "notes": "Tinh chỉnh hiển thị cho máy độ phân giải/DPI khác nhau: chữ trên nút, nhãn chế độ và tiêu đề tự co cho vừa khung (không còn cắt chữ). Ô Số dư EP rộng hơn và hiện đủ số EP lớn. Bỏ vài biểu tượng dễ lỗi hiển thị."
+  "ver": "1.2.2",
+  "notes": "Sửa thanh tiến độ chế độ cấp đích +1: nay 'Số thẻ' = số thẻ CẦN MUA, tiến độ đếm theo số thẻ ĐÃ MUA thực tế và nhảy ngay sau mỗi lần mua (hiển thị 'Đã mua: x/250'). Trước đây tiến độ đếm theo số thẻ +1 đang có sẵn trong kho nên không khớp log."
 }
