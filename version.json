@@ -1,4 +1,4 @@
 {
-  "ver": "1.1.0",
-  "notes": "Sửa lỗi Cấp đích +1: trước đây chọn +1 bấm bắt đầu vẫn tự ép lên +2. Nay để +1 thì tool CHỈ mua thẻ +1 (và +2 nếu bật mua tắt) cho đủ số lượng rồi dừng, không ép."
+  "ver": "1.1.1",
+  "notes": "Sửa triệt để Cấp đích +1: trước đây chọn +1 vẫn bị tự nhảy về +2 và ép 1+1 lên 2 (do phần kẹp giá trị bắt tối thiểu +2). Nay để +1 thì tool CHỈ mua thẻ +1 (và +2 nếu bật mua tắt) cho đủ số lượng rồi dừng, không ép."
 }
