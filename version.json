@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.2",
-  "notes": "Sửa thanh tiến độ chế độ cấp đích +1: nay 'Số thẻ' = số thẻ CẦN MUA, tiến độ đếm theo số thẻ ĐÃ MUA thực tế và nhảy ngay sau mỗi lần mua (hiển thị 'Đã mua: x/250'). Trước đây tiến độ đếm theo số thẻ +1 đang có sẵn trong kho nên không khớp log."
+  "ver": "1.2.3",
+  "notes": "Bộ đếm tiến độ chế độ cấp đích +1: 'Số thẻ' = TỔNG mục tiêu, tính CẢ thẻ đã có sẵn. Ví dụ đặt 100, đã có 60 → tiến độ chạy từ 60/100, mỗi lần mua nhảy 61,62... đủ 100 thì dừng (chỉ mua thêm 40). Nhãn hiển thị 'Đã có: x/100'."
 }
