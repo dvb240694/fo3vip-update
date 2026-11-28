@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.0",
-  "notes": "Làm lại giao diện theo tông bản gốc FO3 AIO LITE: màu xám than + vàng kim, cửa sổ 1 cột dọc gọn gàng, có nhãn phiên bản v1.2.0 trên giao diện. Giữ nguyên toàn bộ chức năng."
+  "ver": "1.2.1",
+  "notes": "Tinh chỉnh hiển thị cho máy độ phân giải/DPI khác nhau: chữ trên nút, nhãn chế độ và tiêu đề tự co cho vừa khung (không còn cắt chữ). Ô Số dư EP rộng hơn và hiện đủ số EP lớn. Bỏ vài biểu tượng dễ lỗi hiển thị."
 }
