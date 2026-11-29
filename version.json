@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.3",
-  "notes": "Bộ đếm tiến độ chế độ cấp đích +1: 'Số thẻ' = TỔNG mục tiêu, tính CẢ thẻ đã có sẵn. Ví dụ đặt 100, đã có 60 → tiến độ chạy từ 60/100, mỗi lần mua nhảy 61,62... đủ 100 thì dừng (chỉ mua thêm 40). Nhãn hiển thị 'Đã có: x/100'."
+  "ver": "1.2.4",
+  "notes": "Thêm TAB MUA CẦU THỦ (chỉ hiện với key admin): chỉ MUA thẻ đúng cấp đã chọn (+1..+10) theo số lượng, KHÔNG ép. Dùng chung danh sách cầu thủ như mục ép thẻ. Có thể mua theo cả DS yêu thích: cầu thủ nào chưa có thẻ hợp giá trên TTCN thì chuyển ngay sang cầu thủ kế, xoay vòng. Số lượng áp cho MỖI cầu thủ và tính cả thẻ đã có sẵn; tiến độ = tổng (số/CT × số CT)."
 }
