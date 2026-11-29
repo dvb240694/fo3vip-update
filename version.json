@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.5",
-  "notes": "AUTO GLXH: làm chắc bước thuê HLV phong độ. Khi vào Team mà chưa ở 'Khu phức hợp CLB', tool sẽ tự chuyển sang đúng tab 'Khu phức hợp CLB' dù đang đứng ở tab con nào (trước đây đòi đúng tab 'Team của tôi' nên hay bị kẹt, vào Team rồi lại đi tìm trận). Vào 'Khu phức hợp CLB' thì CHỈ bấm 'Trung tâm phong độ', không bấm khu nào khác. Tăng thời gian chờ mở bảng lên 30s và ghi log rõ bị kẹt ở bước nào."
+  "ver": "1.2.6",
+  "notes": "AUTO GLXH: mỗi lần bấm Bắt đầu (kể cả sau khi tạm dừng hay tắt mở lại tool) tool LUÔN ra Team thuê HLV phong độ TRƯỚC, thuê xong mới tìm trận. Nếu đang dở 1 trận thì đá nốt trận đó rồi thuê ngay, không cần chờ đủ số trận đã cài. Thuê xong reset bộ đếm trận về 0 để đếm lại từ đầu tới N trận thì thuê tiếp. Có thêm log rõ chính sách thuê và lúc reset bộ đếm."
 }
