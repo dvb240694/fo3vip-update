@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.7",
-  "notes": "AUTO GLXH: sửa đúng lỗi khi ĐÃ có HLV. Lúc đã thuê HLV, tòa 'Trung tâm phong độ' trên bản đồ không hiện tên nữa (đổi thành 'Còn N trận') và dời sang phải-trên nên tool bấm trượt. Nay tool thử lần lượt các điểm NẰM TRÊN đúng tòa 'Trung tâm phong độ' ở cả 2 bố cục (ưu tiên vị trí đã có HLV), tới khi mở được bảng thuê — không bấm khu nào khác trên bản đồ."
+  "ver": "1.2.8",
+  "notes": "AUTO GLXH: sửa lỗi bảng thuê HLV mở ra rồi mất ngay. Trước đây tool bấm dồn nhiều điểm trên bản đồ, điểm bấm sau làm ĐÓNG mất bảng vừa mở nên không thuê được. Nay sau mỗi lần bấm, tool CHỜ và nhận diện bảng đã mở (nền bảng tối + dòng dịch vụ HLV) rồi mới quyết định; khi bảng đã mở thì TUYỆT ĐỐI không bấm lên bản đồ nữa, chuyển thẳng sang chọn HLV và bấm Thuê. Nhận diện bảng cũng nhạy hơn để không bỏ sót."
 }
