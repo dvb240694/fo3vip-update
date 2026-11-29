@@ -1,4 +1,4 @@
 {
-  "ver": "1.3.1",
-  "notes": "MUA CẦU THỦ: DS yêu thích giờ được LƯU LẠI để dùng cho lần sau, không phải nhập lại mỗi lần mua. Danh sách lưu thêm vào file dùng chung (profiles/favorites.json) và tự nạp lại khi mở tool, kể cả khi file cấu hình chính bị mất/hỏng. Ghi file an toàn (ghi tạm rồi đổi tên đè) để không mất cấu hình/DS yêu thích khi tắt tool giữa chừng."
+  "ver": "1.3.2",
+  "notes": "MỚI: GLXH WEB (nút cạnh AUTO GLXH) — tự đá Trận HLV trên web 3Sea (XẾP HẠNG HLV hoặc ĐẤU VỚI MÁY) ngay trong cửa sổ Chrome 3Sea bạn tự đăng nhập, không cần mở game, không chiếm chuột. Tự chọn chiến thuật số 1–6 + ÁP DỤNG, tự vào lại trận khi bị thoát, tự về sảnh và đá tiếp, thống kê thắng/hòa/thua, hết lượt ngày thì dừng hoặc chờ ngày mới."
 }
