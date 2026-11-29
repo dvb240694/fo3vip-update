@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.9",
-  "notes": "AUTO GLXH thuê HLV: sửa đúng lỗi bảng mở nhưng tool KHÔNG nhận ra (nên bấm lại làm đóng bảng, 3 lần rồi đi tìm trận). Nay nhận diện bảng theo chính các DÒNG DỊCH VỤ HLV (chắc hơn cách đo nền tối cũ hay trùng chữ). Khi bảng đã mở: GIỮ bảng, tuyệt đối không bấm bản đồ nữa, chọn dòng HLV cấp cao nhất (Lv.3) rồi Sa thải → Thuê cho tới xong; chỉ đóng bảng sau khi thuê xong. Căn lại tọa độ dòng HLV về đúng nhãn (~955,857) và lưu ảnh debug 'phongdo_mo' khi mở bảng."
+  "ver": "1.3.0",
+  "notes": "AUTO GLXH thuê HLV — sửa triệt để sau khi phân tích ảnh debug. Lỗi cũ do 2 việc: (1) tool bấm khi bản đồ Khu phức hợp CLB CHƯA tải xong (camera khác, nền bê tông sáng) nên bấm trượt; (2) cách nhận diện bảng theo chữ bị nền bê tông/mái nhà sáng của bản đồ đánh lừa → tưởng bảng đã mở rồi bấm tiếp làm đóng mất bảng hoặc mở nhầm công trình khác (Ngân hàng CLB). Bản mới: CHỜ bản đồ tải xong + đứng yên (ô Quỹ tích lũy đã hiện số, 2 khung hình liên tiếp không đổi) rồi mới bấm; chỉ bấm 1 lần vào tòa Trung tâm phong độ rồi chờ tới 3.8s; nhận diện bảng bằng KHỐI giao diện (hộp thông tin trái nền tối + nút Đóng góp xanh lá) thay vì chữ; bảng đã mở thì giữ nguyên, không bấm bản đồ nữa."
 }
