@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.6",
-  "notes": "AUTO GLXH: mỗi lần bấm Bắt đầu (kể cả sau khi tạm dừng hay tắt mở lại tool) tool LUÔN ra Team thuê HLV phong độ TRƯỚC, thuê xong mới tìm trận. Nếu đang dở 1 trận thì đá nốt trận đó rồi thuê ngay, không cần chờ đủ số trận đã cài. Thuê xong reset bộ đếm trận về 0 để đếm lại từ đầu tới N trận thì thuê tiếp. Có thêm log rõ chính sách thuê và lúc reset bộ đếm."
+  "ver": "1.2.7",
+  "notes": "AUTO GLXH: sửa đúng lỗi khi ĐÃ có HLV. Lúc đã thuê HLV, tòa 'Trung tâm phong độ' trên bản đồ không hiện tên nữa (đổi thành 'Còn N trận') và dời sang phải-trên nên tool bấm trượt. Nay tool thử lần lượt các điểm NẰM TRÊN đúng tòa 'Trung tâm phong độ' ở cả 2 bố cục (ưu tiên vị trí đã có HLV), tới khi mở được bảng thuê — không bấm khu nào khác trên bản đồ."
 }
