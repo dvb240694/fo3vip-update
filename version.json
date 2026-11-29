@@ -1,4 +1,4 @@
 {
-  "ver": "1.3.0",
-  "notes": "AUTO GLXH thuê HLV — sửa triệt để sau khi phân tích ảnh debug. Lỗi cũ do 2 việc: (1) tool bấm khi bản đồ Khu phức hợp CLB CHƯA tải xong (camera khác, nền bê tông sáng) nên bấm trượt; (2) cách nhận diện bảng theo chữ bị nền bê tông/mái nhà sáng của bản đồ đánh lừa → tưởng bảng đã mở rồi bấm tiếp làm đóng mất bảng hoặc mở nhầm công trình khác (Ngân hàng CLB). Bản mới: CHỜ bản đồ tải xong + đứng yên (ô Quỹ tích lũy đã hiện số, 2 khung hình liên tiếp không đổi) rồi mới bấm; chỉ bấm 1 lần vào tòa Trung tâm phong độ rồi chờ tới 3.8s; nhận diện bảng bằng KHỐI giao diện (hộp thông tin trái nền tối + nút Đóng góp xanh lá) thay vì chữ; bảng đã mở thì giữ nguyên, không bấm bản đồ nữa."
+  "ver": "1.3.1",
+  "notes": "MUA CẦU THỦ: DS yêu thích giờ được LƯU LẠI để dùng cho lần sau, không phải nhập lại mỗi lần mua. Danh sách lưu thêm vào file dùng chung (profiles/favorites.json) và tự nạp lại khi mở tool, kể cả khi file cấu hình chính bị mất/hỏng. Ghi file an toàn (ghi tạm rồi đổi tên đè) để không mất cấu hình/DS yêu thích khi tắt tool giữa chừng."
 }
