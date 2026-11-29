@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.8",
-  "notes": "AUTO GLXH: sửa lỗi bảng thuê HLV mở ra rồi mất ngay. Trước đây tool bấm dồn nhiều điểm trên bản đồ, điểm bấm sau làm ĐÓNG mất bảng vừa mở nên không thuê được. Nay sau mỗi lần bấm, tool CHỜ và nhận diện bảng đã mở (nền bảng tối + dòng dịch vụ HLV) rồi mới quyết định; khi bảng đã mở thì TUYỆT ĐỐI không bấm lên bản đồ nữa, chuyển thẳng sang chọn HLV và bấm Thuê. Nhận diện bảng cũng nhạy hơn để không bỏ sót."
+  "ver": "1.2.9",
+  "notes": "AUTO GLXH thuê HLV: sửa đúng lỗi bảng mở nhưng tool KHÔNG nhận ra (nên bấm lại làm đóng bảng, 3 lần rồi đi tìm trận). Nay nhận diện bảng theo chính các DÒNG DỊCH VỤ HLV (chắc hơn cách đo nền tối cũ hay trùng chữ). Khi bảng đã mở: GIỮ bảng, tuyệt đối không bấm bản đồ nữa, chọn dòng HLV cấp cao nhất (Lv.3) rồi Sa thải → Thuê cho tới xong; chỉ đóng bảng sau khi thuê xong. Căn lại tọa độ dòng HLV về đúng nhãn (~955,857) và lưu ảnh debug 'phongdo_mo' khi mở bảng."
 }
