@@ -1,4 +1,4 @@
 {
-  "ver": "1.2.4",
-  "notes": "Thêm TAB MUA CẦU THỦ (chỉ hiện với key admin): chỉ MUA thẻ đúng cấp đã chọn (+1..+10) theo số lượng, KHÔNG ép. Dùng chung danh sách cầu thủ như mục ép thẻ. Có thể mua theo cả DS yêu thích: cầu thủ nào chưa có thẻ hợp giá trên TTCN thì chuyển ngay sang cầu thủ kế, xoay vòng. Số lượng áp cho MỖI cầu thủ và tính cả thẻ đã có sẵn; tiến độ = tổng (số/CT × số CT)."
+  "ver": "1.2.5",
+  "notes": "AUTO GLXH: làm chắc bước thuê HLV phong độ. Khi vào Team mà chưa ở 'Khu phức hợp CLB', tool sẽ tự chuyển sang đúng tab 'Khu phức hợp CLB' dù đang đứng ở tab con nào (trước đây đòi đúng tab 'Team của tôi' nên hay bị kẹt, vào Team rồi lại đi tìm trận). Vào 'Khu phức hợp CLB' thì CHỈ bấm 'Trung tâm phong độ', không bấm khu nào khác. Tăng thời gian chờ mở bảng lên 30s và ghi log rõ bị kẹt ở bước nào."
 }
