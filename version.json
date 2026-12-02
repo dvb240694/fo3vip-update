@@ -1,4 +1,4 @@
 {
-  "ver": "1.3.3",
-  "notes": "MUA CẦU THỦ: mở cho TẤT CẢ mọi người (trước đây chỉ key admin mới thấy). Mọi key giờ đều có tab MUA CẦU THỦ — chỉ mua thẻ đúng cấp đã chọn theo số lượng, dùng chung DS cầu thủ + DS yêu thích như các chế độ khác. (Vẫn có đủ GLXH WEB của 1.3.2.)"
+  "ver": "1.3.4",
+  "notes": "AUTO GLXH — thuê HLV phong độ: số trận giữa 2 lần thuê giờ là ô TỰ ĐIỀN rõ ràng trên giao diện ('Cứ mỗi [số] trận thì ra thuê HLV lại', nhập 1–99), được lưu lại cho lần sau. Đưa ô này ra dòng riêng để không bị che khi màn hình phóng to 125%/150%."
 }
