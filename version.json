@@ -1,4 +1,4 @@
 {
-  "ver": "1.3.4",
-  "notes": "AUTO GLXH — thuê HLV phong độ: số trận giữa 2 lần thuê giờ là ô TỰ ĐIỀN rõ ràng trên giao diện ('Cứ mỗi [số] trận thì ra thuê HLV lại', nhập 1–99), được lưu lại cho lần sau. Đưa ô này ra dòng riêng để không bị che khi màn hình phóng to 125%/150%."
+  "ver": "1.3.5",
+  "notes": "Đổi tên hiển thị của tool thành 'FO3 VIP' trên toàn bộ giao diện (tiêu đề cửa sổ, logo, nhãn, các hộp thoại kích hoạt/cập nhật, cửa sổ AUTO GLXH và GLXH WEB). Tên file chạy và kho tự cập nhật giữ nguyên nên tool vẫn tự cập nhật bình thường, không ảnh hưởng key đã kích hoạt."
 }
