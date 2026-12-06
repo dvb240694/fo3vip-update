@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.9",
-  "notes": "FARM NC: dropdown Mùa thực ra mở ở lần bấm đầu, nhưng tool nhận diện sai rồi bấm lại làm nó đóng. Sửa nhận diện bằng so sánh điểm ảnh, chỉ bấm lại khi chưa mở."
+  "ver": "1.5.0",
+  "notes": "FARM NC: chọn mùa đã đúng. Thêm vòng MUA: chọn thẻ (ưu tiên + cao), bấm Mua, Enter 2 lần xác nhận, lặp đủ số lượng 'Trần mua'; dừng khi nút Mua không sáng (hết thẻ). Lưu ảnh hộp xác nhận 5a/5b/5c."
 }
