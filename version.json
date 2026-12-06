@@ -1,4 +1,4 @@
 {
-  "ver": "1.5.1",
-  "notes": "FARM NC: sửa lỗi chỉ mua 1 thẻ rồi dừng; mua nhanh hơn: chờ theo hình (hộp xác nhận, hộp Đã mua) thay vì chờ cố định, bấm Enter ngay khi hộp hiện; rút ngắn các bước chọn Chỉ số/Mùa/Tìm."
+  "ver": "1.5.2",
+  "notes": "FARM NC: sửa lỗi sau khi mua 1 thẻ không chọn lại được dòng cầu thủ (game chỉ nhận hover). Thêm bấm chậm: rê chuột chờ hover rồi mới nhấn; thử lại bằng bấm đúp và điểm khác."
 }
