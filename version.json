@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.2",
-  "notes": "FARM NC: dùng lại DANH SÁCH CẦU THỦ CÓ SẴN của tool để chọn cầu thủ nguyên liệu (gõ tên/mùa/SPID để lọc) thay vì gõ tay. Chọn xong tự điền tên, OVR và mùa tương ứng. Không cần SID/server."
+  "ver": "1.4.3",
+  "notes": "FARM NC: SỬA LỆCH TỌA ĐỘ (bản trước cộng thừa 27 điểm nên bấm trượt ô tên / nút Tìm / dòng cầu thủ). Tên cầu thủ chọn từ danh sách được gõ vào ô 'Điền tên cầu thủ' và tool KIỂM TRA chữ đã vào ô chưa; nếu gõ ngầm không vào thì chớp game ~0,3 giây gõ phím thật (không di chuyển/bấm chuột, có thể tắt). Mặc định chạy ngầm, không chiếm chuột."
 }
