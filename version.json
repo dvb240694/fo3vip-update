@@ -1,4 +1,4 @@
 {
-  "ver": "1.5.3",
-  "notes": "FARM NC: mua liên tục không trễ. Nhớ dòng thẻ đã chọn được, mua xong bấm thẳng lại dòng đó (không dò dòng khác), rút ngắn hover/chờ, bỏ chờ thừa sau hộp Đã mua."
+  "ver": "1.5.4",
+  "notes": "FARM NC: đọc huy hiệu thẻ từng dòng (+1 / +2 / khác). Ưu tiên + cao: mua hết +2 rồi mới +1, không lẫn lộn, không bao giờ chọn dòng khác loại khi bấm trượt, không mua thẻ +5 trở lên."
 }
