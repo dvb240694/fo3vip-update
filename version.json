@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.8",
-  "notes": "FARM NC: dropdown Mùa vẫn không mở khi bấm ở giữa ô. Thử bấm nhiều điểm khác nhau (mũi tên, đầu ô...), lưu ảnh từng lần thử (farmnc_2d_thu*) để căn."
+  "ver": "1.4.9",
+  "notes": "FARM NC: dropdown Mùa thực ra mở ở lần bấm đầu, nhưng tool nhận diện sai rồi bấm lại làm nó đóng. Sửa nhận diện bằng so sánh điểm ảnh, chỉ bấm lại khi chưa mở."
 }
