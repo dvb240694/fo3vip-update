@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.3",
-  "notes": "FARM NC: SỬA LỆCH TỌA ĐỘ (bản trước cộng thừa 27 điểm nên bấm trượt ô tên / nút Tìm / dòng cầu thủ). Tên cầu thủ chọn từ danh sách được gõ vào ô 'Điền tên cầu thủ' và tool KIỂM TRA chữ đã vào ô chưa; nếu gõ ngầm không vào thì chớp game ~0,3 giây gõ phím thật (không di chuyển/bấm chuột, có thể tắt). Mặc định chạy ngầm, không chiếm chuột."
+  "ver": "1.4.4",
+  "notes": "FARM NC: tự chọn dropdown 'Chỉ số' (OVR tối đa) theo OVR của cầu thủ nguyên liệu (các mức 65/70/75/80/85/90, chọn mức nhỏ nhất ≥ OVR cần) để dòng đầu kết quả là đúng cầu thủ. Dropdown 'Mùa' vẫn chọn tay trong game, sẽ làm ở bản sau."
 }
