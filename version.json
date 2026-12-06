@@ -1,4 +1,4 @@
 {
- "ver": "1.7.6",
- "notes": "FARM NC VIP: không báo đội đầy nhầm, bấm Mua/chọn thẻ 5 lần, chờ danh sách tải"
+ "ver": "1.7.7",
+ "notes": "FARM NC VIP: thời gian chờ tối đa 4 giây"
 }
