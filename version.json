@@ -1,1 +1,4 @@
-{"ver":"1.6.7","notes":"FARM NC: ghi nhật ký ra file, sửa nhánh Nâng cấp thất bại - Phục hồi"}
+{
+ "ver": "1.6.8",
+ "notes": "FARM NC: sửa ghép sai +2 với +3, bấm Nâng cấp chắc chắn, không bỏ cặp còn lại"
+}
