@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.4",
-  "notes": "FARM NC: tự chọn dropdown 'Chỉ số' (OVR tối đa) theo OVR của cầu thủ nguyên liệu (các mức 65/70/75/80/85/90, chọn mức nhỏ nhất ≥ OVR cần) để dòng đầu kết quả là đúng cầu thủ. Dropdown 'Mùa' vẫn chọn tay trong game, sẽ làm ở bản sau."
+  "ver": "1.4.5",
+  "notes": "FARM NC: tự chọn dropdown 'Mùa' (các mùa thấy sẵn: 2016, 2011, 2010, 2009; mùa khác chọn tay trong game). Cùng với tự chọn OVR ở bản trước, tool giờ tự điền tên + OVR + Mùa rồi bấm Tìm."
 }
