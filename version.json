@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.7",
-  "notes": "FARM NC: dropdown Mùa trước đây không mở (bấm không ăn) nên mùa không đổi. Giờ tool kiểm tra dropdown đã mở chưa, chưa mở thì bấm lại, không mở được thì dừng. Mùa luôn lấy theo cầu thủ đã chọn (Kaka 10WC -> 10 WC)."
+  "ver": "1.4.8",
+  "notes": "FARM NC: dropdown Mùa vẫn không mở khi bấm ở giữa ô. Thử bấm nhiều điểm khác nhau (mũi tên, đầu ô...), lưu ảnh từng lần thử (farmnc_2d_thu*) để căn."
 }
