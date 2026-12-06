@@ -1,4 +1,4 @@
 {
-  "ver": "1.5.2",
-  "notes": "FARM NC: sửa lỗi sau khi mua 1 thẻ không chọn lại được dòng cầu thủ (game chỉ nhận hover). Thêm bấm chậm: rê chuột chờ hover rồi mới nhấn; thử lại bằng bấm đúp và điểm khác."
+  "ver": "1.5.3",
+  "notes": "FARM NC: mua liên tục không trễ. Nhớ dòng thẻ đã chọn được, mua xong bấm thẳng lại dòng đó (không dò dòng khác), rút ngắn hover/chờ, bỏ chờ thừa sau hộp Đã mua."
 }
