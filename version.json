@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.0",
-  "notes": "TUÂN THỦ QUY ĐỊNH SERVER: GỠ HOÀN TOÀN chức năng lấy SID. Mở tool KHÔNG còn tự kết nối hay tự quét game để lấy SID; đã xóa hẳn phần đọc bộ nhớ game (SessionScanner); phần nhập/kết nối SID bị khóa; SID đã lưu cũ bị xóa. Các chế độ Ép thẻ / Farm điểm / Dọn kho / Mua cầu thủ (chạy qua SID) tạm khóa, đang được chuyển sang auto-click. AUTO GLXH và GLXH WEB vẫn chạy bình thường."
+  "ver": "1.4.1",
+  "notes": "FARM NC bằng AUTO-CLICK (bản thử bước 1, không dùng SID): thêm nút 'FARM NC' trên đầu tool. Bot nhìn màn hình + click trong game để vào TTCN, điền tên cầu thủ nguyên liệu, bấm Tìm, mở 'Tìm d.s bán' và thử mua thẻ. Đây là bản ĐẦU để căn tọa độ: bật 'Lưu ảnh từng bước' rồi gửi lại ảnh trong thư mục 'screenshots' để chỉnh cho đúng. Chọn OVR/Mùa tự động và mua hết (ưu tiên + cao) sẽ hoàn thiện ở bản sau."
 }
