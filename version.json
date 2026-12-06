@@ -1,4 +1,4 @@
 {
-  "ver": "1.4.6",
-  "notes": "FARM NC: sửa chọn MÙA theo đúng cầu thủ đã chọn (trước đây các mùa như 10WC, WB bị bỏ qua nên giữ mùa cũ). Ô Mùa giờ là danh sách tên như trong game (2016, 2011, ..., 2006, 10 WC, 06 WC, 14 WC, World Best), tự điền khi chọn cầu thủ. Tool cuộn dropdown Mùa bằng con lăn (ngầm) để chọn các mùa nằm dưới. Bản đầu của phần cuộn, cần căn lại theo ảnh chạy thử."
+  "ver": "1.4.7",
+  "notes": "FARM NC: dropdown Mùa trước đây không mở (bấm không ăn) nên mùa không đổi. Giờ tool kiểm tra dropdown đã mở chưa, chưa mở thì bấm lại, không mở được thì dừng. Mùa luôn lấy theo cầu thủ đã chọn (Kaka 10WC -> 10 WC)."
 }
