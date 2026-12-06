@@ -1,4 +1,4 @@
 {
-  "ver": "1.5.0",
-  "notes": "FARM NC: chọn mùa đã đúng. Thêm vòng MUA: chọn thẻ (ưu tiên + cao), bấm Mua, Enter 2 lần xác nhận, lặp đủ số lượng 'Trần mua'; dừng khi nút Mua không sáng (hết thẻ). Lưu ảnh hộp xác nhận 5a/5b/5c."
+  "ver": "1.5.1",
+  "notes": "FARM NC: sửa lỗi chỉ mua 1 thẻ rồi dừng; mua nhanh hơn: chờ theo hình (hộp xác nhận, hộp Đã mua) thay vì chờ cố định, bấm Enter ngay khi hộp hiện; rút ngắn các bước chọn Chỉ số/Mùa/Tìm."
 }
