@@ -1,4 +1,4 @@
 {
-  "ver": "1.5.5",
-  "notes": "FARM NC: sửa lỗi mua lẫn +1/+2. Nguyên nhân: nút Mua đã sáng sẵn nhờ dòng +1 được chọn mặc định nên tool tưởng đã chọn đúng. Giờ kiểm tra khung vàng đúng dòng cần mua mới bấm Mua; nhớ cách bấm thành công."
+  "ver": "1.5.6",
+  "notes": "FARM NC: tự tắt mọi thông báo của game (vd 'Vui lòng đợi một chút rồi thử lại') bằng Chấp nhận (Enter) rồi tiếp tục; nếu thông báo chen vào lúc mua thì mua lại thẻ đó."
 }
