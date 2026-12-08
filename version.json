@@ -1,4 +1,4 @@
 {
- "ver": "1.8.11",
- "notes": "Sửa đọc số + thẻ khi mua + cao trước; ÉP MỤC TIÊU kiểm tra cột Thẻ đã xếp tăng dần, bấm tiêu đề lại nếu bấm hụt."
+ "ver": "1.8.12",
+ "notes": "ÉP MỤC TIÊU: chờ danh sách nâng cấp tải xong rồi mới đọc/sắp xếp (sửa lỗi mua xong chưa nâng cấp đã ra TTCN, không bấm cột Thẻ 2 lần)."
 }
