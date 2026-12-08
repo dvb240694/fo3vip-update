@@ -1,4 +1,4 @@
 {
- "ver": "1.8.10",
- "notes": "Sửa đọc số + của thẻ (+2/+3/+4) khi mua + cao trước: trước đây +3 bị đọc nhầm thành \"?\" nên mua +2 trước."
+ "ver": "1.8.11",
+ "notes": "Sửa đọc số + thẻ khi mua + cao trước; ÉP MỤC TIÊU kiểm tra cột Thẻ đã xếp tăng dần, bấm tiêu đề lại nếu bấm hụt."
 }
