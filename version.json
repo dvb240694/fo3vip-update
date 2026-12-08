@@ -1,4 +1,4 @@
 {
- "ver": "1.8.3",
- "notes": "Sửa AUTO GLXH: nhận diện đúng bảng Trung tâm phong độ khi nút Đóng góp màu xám, để tiến hành sa thải/thuê. Giao diện mới gộp chức năng vào mục 3."
+ "ver": "1.8.4",
+ "notes": "ÉP MỤC TIÊU: thêm ô \"Sử dụng điểm nâng cấp\" (chỉ dùng điểm cho +4 với +4). Sửa nhận diện bảng thuê HLV. Giao diện gộp chức năng vào mục 3."
 }
