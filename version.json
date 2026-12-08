@@ -1,4 +1,4 @@
 {
- "ver": "1.8.5",
- "notes": "Giao diện mới gọn: BẮT ĐẦU/DỪNG luôn hiện cố định, mục 3 tự co theo màn hình (1366x768 → 1920x1080, mọi DPI), nhận diện game ổn định hơn ở độ phân giải thấp."
+ "ver": "1.8.6",
+ "notes": "Sửa MUA THẺ / ÉP MỤC TIÊU: mua xong không dừng sớm sau 1 thẻ nữa (chờ danh sách làm mới, chọn lại dòng khi nút Mua chưa sáng). Giao diện gọn, BẮT ĐẦU/DỪNG cố định."
 }
