@@ -1,4 +1,4 @@
 {
- "ver": "1.8.8",
- "notes": "Sửa ÉP MỤC TIÊU: vào đúng Q.lý đội để nâng cấp, bỏ qua cầu thủ đang trong đội hình, khép kín không dừng khi lỗi lẻ. Làm nét ảnh khi game chạy 1366x768/1280x720 để nhận diện đúng."
+ "ver": "1.8.9",
+ "notes": "ÉP MỤC TIÊU: bỏ các khoảng nghỉ thừa khi nâng cấp/phục hồi, thao tác liên tục; log đo thời gian từng chu kỳ."
 }
