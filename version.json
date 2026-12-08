@@ -1,4 +1,4 @@
 {
- "ver": "1.8.2",
- "notes": "Giao diện mới: bấm AUTO GLXH / GLXH WEB / ÉP MỤC TIÊU / FARM NC VIP / MUA THẺ ở mục 2 thì thiết lập hiện ngay ở mục 3 (không còn bảng phụ), nhật ký chung ở mục 5."
+ "ver": "1.8.3",
+ "notes": "Sửa AUTO GLXH: nhận diện đúng bảng Trung tâm phong độ khi nút Đóng góp màu xám, để tiến hành sa thải/thuê. Giao diện mới gộp chức năng vào mục 3."
 }
