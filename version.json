@@ -1,4 +1,4 @@
 {
- "ver": "1.8.1",
- "notes": "Giao diện: chuyển các nút chức năng xuống mục 2, bỏ các chế độ SID"
+ "ver": "1.8.2",
+ "notes": "Giao diện mới: bấm AUTO GLXH / GLXH WEB / ÉP MỤC TIÊU / FARM NC VIP / MUA THẺ ở mục 2 thì thiết lập hiện ngay ở mục 3 (không còn bảng phụ), nhật ký chung ở mục 5."
 }
