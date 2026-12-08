@@ -1,4 +1,4 @@
 {
- "ver": "1.8.9",
- "notes": "ÉP MỤC TIÊU: bỏ các khoảng nghỉ thừa khi nâng cấp/phục hồi, thao tác liên tục; log đo thời gian từng chu kỳ."
+ "ver": "1.8.10",
+ "notes": "Sửa đọc số + của thẻ (+2/+3/+4) khi mua + cao trước: trước đây +3 bị đọc nhầm thành \"?\" nên mua +2 trước."
 }
