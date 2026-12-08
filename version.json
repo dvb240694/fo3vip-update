@@ -1,4 +1,4 @@
 {
- "ver": "1.8.4",
- "notes": "ÉP MỤC TIÊU: thêm ô \"Sử dụng điểm nâng cấp\" (chỉ dùng điểm cho +4 với +4). Sửa nhận diện bảng thuê HLV. Giao diện gộp chức năng vào mục 3."
+ "ver": "1.8.5",
+ "notes": "Giao diện mới gọn: BẮT ĐẦU/DỪNG luôn hiện cố định, mục 3 tự co theo màn hình (1366x768 → 1920x1080, mọi DPI), nhận diện game ổn định hơn ở độ phân giải thấp."
 }
