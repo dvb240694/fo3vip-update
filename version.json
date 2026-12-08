@@ -1,4 +1,4 @@
 {
- "ver": "1.8.6",
- "notes": "Sửa MUA THẺ / ÉP MỤC TIÊU: mua xong không dừng sớm sau 1 thẻ nữa (chờ danh sách làm mới, chọn lại dòng khi nút Mua chưa sáng). Giao diện gọn, BẮT ĐẦU/DỪNG cố định."
+ "ver": "1.8.7",
+ "notes": "Thêm D.S MUA cho ÉP MỤC TIÊU và MUA THẺ: tìm xoay vòng từng cầu thủ trong danh sách tới khi mua đủ hoặc đội đầy. Sửa mua dừng sớm sau 1 thẻ."
 }
