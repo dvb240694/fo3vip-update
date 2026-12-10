@@ -1,4 +1,4 @@
 {
- "ver": "1.8.14",
- "notes": "Hết thẻ trong shop: cứ ~1 giây Tìm lại một lần, không tự dừng, chỉ dừng khi bấm DỪNG."
+ "ver": "1.8.15",
+ "notes": "ÉP MỤC TIÊU: bỏ ô tích dùng điểm NC, thay bằng chọn mức bắt đầu dùng điểm (Không dùng / +1 / +2 / +3 / +4): chọn +N thì ghép thẻ từ +N tới +4 sẽ bật Điểm dùng."
 }
