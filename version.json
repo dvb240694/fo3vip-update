@@ -1,4 +1,4 @@
 {
- "ver": "1.8.26",
- "notes": "Sửa: 'Dùng điểm nâng cấp từ +3' không bật điểm do đọc sai cấp thẻ; nay đọc chữ số +2/+3 ổn định, suy ra +4."
+ "ver": "1.8.27",
+ "notes": "ÉP MỤC TIÊU: đưa ô 'CHỈ mua +2 và +1' lên ngay dưới ô Ưu tiên thẻ + cao (nhìn thấy ngay)."
 }
