@@ -1,4 +1,4 @@
 {
- "ver": "1.8.22",
- "notes": "Mua thẻ: dòng đã chọn mà nút Mua chưa sáng thì bấm lại 2-3 lần (đổi vị trí) cho tới khi sáng rồi mua. ÉP MỤC TIÊU thêm giới hạn mức ép +3/+4/+5."
+ "ver": "1.8.23",
+ "notes": "Sửa: bấm lại dòng thẻ không còn bấm vào tên cầu thủ (mở bảng Thông tin); tự đóng bảng Thông tin; chỉ bấm khi đang ở Kết quả tìm."
 }
