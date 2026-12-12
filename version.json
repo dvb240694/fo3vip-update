@@ -1,4 +1,4 @@
 {
- "ver": "1.8.16",
- "notes": "ÉP MỤC TIÊU: có Trần mua thì mua ĐỦ số rồi mới nâng cấp (chờ thẻ phù hợp, Tìm lại mỗi giây); Mua không sáng thì Tìm lại danh sách bán trước khi kết luận đầy."
+ "ver": "1.8.17",
+ "notes": "Mua thẻ: kiểm tra số + trên hộp xác nhận mua trước khi mua; sai thẻ (VD ra +1 khi đã chọn +2/+3) thì bấm Hủy và chọn lại."
 }
