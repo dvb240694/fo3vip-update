@@ -1,4 +1,4 @@
 {
- "ver": "1.8.23",
- "notes": "Sửa: bấm lại dòng thẻ không còn bấm vào tên cầu thủ (mở bảng Thông tin); tự đóng bảng Thông tin; chỉ bấm khi đang ở Kết quả tìm."
+ "ver": "1.8.24",
+ "notes": "Thêm Hẹn giờ tắt máy: chọn giờ:phút, tới giờ tool dừng mọi chức năng rồi tắt máy sau 30 giây (có nút hủy)."
 }
