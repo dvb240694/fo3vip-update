@@ -1,4 +1,4 @@
 {
- "ver": "1.8.18",
- "notes": "Mua thẻ: kiểm tra dòng đã được CHỌN THẬT (bỏ chuột ra, khung vàng còn thì mới mua), tự đổi cách bấm khi chỉ hover; Hủy hộp mua chắc chắn hơn."
+ "ver": "1.8.19",
+ "notes": "Mua thẻ nhanh hơn: nhớ cách bấm đã chọn thật, bỏ kiểm tra thừa, giảm chờ cố định; log thời gian từng thẻ."
 }
