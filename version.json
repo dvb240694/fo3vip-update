@@ -1,4 +1,4 @@
 {
- "ver": "1.8.19",
- "notes": "Mua thẻ nhanh hơn: nhớ cách bấm đã chọn thật, bỏ kiểm tra thừa, giảm chờ cố định; log thời gian từng thẻ."
+ "ver": "1.8.20",
+ "notes": "Thêm tab ÉP THẺ: chỉ nâng cấp (+1/+1 … +4/+4), có tùy chọn giới hạn mức ép +3/+4/+5 và dùng điểm ở +4."
 }
