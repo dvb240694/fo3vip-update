@@ -1,4 +1,4 @@
 {
- "ver": "1.8.29",
- "notes": "Key thường chỉ dùng AUTO GLXH và GLXH WEB. ÉP MỤC TIÊU, FARM NC VIP, MUA THẺ, ÉP THẺ chỉ mở với KEY ADMIN (vừa kích hoạt admin thì tắt rồi mở lại tool)."
+ "ver": "1.8.30",
+ "notes": "FARM NC VIP / ÉP MỤC TIÊU: sửa lỗi mua nhầm thẻ +5 khi chỉ mua +1 (cửa sổ game không phải 16:9, vd 1920x1200, làm lệch vùng đọc số +). Chế độ chỉ +1 giờ bắt buộc hộp xác nhận hiện đúng chữ '+1' mới bấm Mua, sai là Hủy. Mua nhanh hơn (bớt chụp màn thừa, xử lý ảnh nhanh hơn)."
 }
