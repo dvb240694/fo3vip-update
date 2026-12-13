@@ -1,4 +1,4 @@
 {
- "ver": "1.8.27",
- "notes": "ÉP MỤC TIÊU: đưa ô 'CHỈ mua +2 và +1' lên ngay dưới ô Ưu tiên thẻ + cao (nhìn thấy ngay)."
+ "ver": "1.8.28",
+ "notes": "Sửa chuyển pha mua↔nâng cấp: không coi 'chưa chọn được dòng' là đội đầy; nâng cấp kiểm tra lại lần cuối (bỏ chuột, bỏ tích dở, quét lại) trước khi ra TTCN."
 }
