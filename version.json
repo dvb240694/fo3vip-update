@@ -1,4 +1,4 @@
 {
- "ver": "1.8.28",
- "notes": "Sửa chuyển pha mua↔nâng cấp: không coi 'chưa chọn được dòng' là đội đầy; nâng cấp kiểm tra lại lần cuối (bỏ chuột, bỏ tích dở, quét lại) trước khi ra TTCN."
+ "ver": "1.8.29",
+ "notes": "Key thường chỉ dùng AUTO GLXH và GLXH WEB. ÉP MỤC TIÊU, FARM NC VIP, MUA THẺ, ÉP THẺ chỉ mở với KEY ADMIN (vừa kích hoạt admin thì tắt rồi mở lại tool)."
 }
