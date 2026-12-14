@@ -1,4 +1,4 @@
 {
- "ver": "1.8.31",
- "notes": "ÉP MỤC TIÊU / MUA THẺ: xóa trống ô 'Trần mua' giờ được hiểu là 0 = không giới hạn (trước đó ô trống vẫn giữ số cũ, vd 1, nên chỉ mua 1 thẻ rồi vào nâng cấp). Log khi bắt đầu ghi rõ Trần mua."
+ "ver": "1.8.32",
+ "notes": "ÉP MỤC TIÊU: thêm ô 'Số lượng mục tiêu' + bộ đếm x/N cùng hàng: ép đủ N thẻ đạt mức 'Giới hạn mức ép' (vd +4) thì tự dừng. Kèm 1.8.31: ô Trần mua trống = 0 (không giới hạn)."
 }
