@@ -1,4 +1,4 @@
 {
- "ver": "1.8.32",
- "notes": "ÉP MỤC TIÊU: thêm ô 'Số lượng mục tiêu' + bộ đếm x/N cùng hàng: ép đủ N thẻ đạt mức 'Giới hạn mức ép' (vd +4) thì tự dừng. Kèm 1.8.31: ô Trần mua trống = 0 (không giới hạn)."
+ "ver": "1.8.33",
+ "notes": "Sửa lỗi MUA THIẾU rồi vào nâng cấp sớm: thẻ cầu thủ tối màu (vd S. Mane) làm tool tưởng hộp mua là 'thông báo' → bấm Enter mua ngầm không đếm, 3 lần thì tưởng đội đầy và bỏ mua cả danh sách. Nay nhận hộp mua theo nút Hủy, chờ hộp hiện hẳn, kiểm tra đúng +1 rồi mới mua và đếm đủ số."
 }
