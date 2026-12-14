@@ -1,4 +1,4 @@
 {
- "ver": "1.8.30",
- "notes": "FARM NC VIP / ÉP MỤC TIÊU: sửa lỗi mua nhầm thẻ +5 khi chỉ mua +1 (cửa sổ game không phải 16:9, vd 1920x1200, làm lệch vùng đọc số +). Chế độ chỉ +1 giờ bắt buộc hộp xác nhận hiện đúng chữ '+1' mới bấm Mua, sai là Hủy. Mua nhanh hơn (bớt chụp màn thừa, xử lý ảnh nhanh hơn)."
+ "ver": "1.8.31",
+ "notes": "ÉP MỤC TIÊU / MUA THẺ: xóa trống ô 'Trần mua' giờ được hiểu là 0 = không giới hạn (trước đó ô trống vẫn giữ số cũ, vd 1, nên chỉ mua 1 thẻ rồi vào nâng cấp). Log khi bắt đầu ghi rõ Trần mua."
 }
