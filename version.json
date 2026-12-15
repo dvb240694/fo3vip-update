@@ -1,4 +1,4 @@
 {
- "ver": "1.8.33",
- "notes": "Sửa lỗi MUA THIẾU rồi vào nâng cấp sớm: thẻ cầu thủ tối màu (vd S. Mane) làm tool tưởng hộp mua là 'thông báo' → bấm Enter mua ngầm không đếm, 3 lần thì tưởng đội đầy và bỏ mua cả danh sách. Nay nhận hộp mua theo nút Hủy, chờ hộp hiện hẳn, kiểm tra đúng +1 rồi mới mua và đếm đủ số."
+ "ver": "1.8.34",
+ "notes": "FARM NC VIP 'Ưu tiên mua + cao': đọc đúng số + của từng thẻ (+2, +3, +4) để mua thẻ + cao nhất trước (bản cũ coi +2/+3/+4 như nhau nên mua dòng trên là +2). Tắt tiếng báo 'ding' của Windows trong lúc tool mở (đóng tool là bật lại), không ảnh hưởng tiếng game."
 }
