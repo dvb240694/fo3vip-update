@@ -1,4 +1,4 @@
 {
- "ver": "1.8.36",
- "notes": "AUTO GLXH theo giao diện game mới: bước thuê HLV ở Khu phức hợp CLB nhận đúng tab xanh chanh, bấm đúng tòa 'Trung tâm phong độ' (điểm bấm đo lại trên ảnh thật, tránh dải nhãn 'Còn N trận'), luôn chọn HLV phong độ cấp CAO NHẤT (Lv.5) rồi bấm Thuê; nhận cả nút xác nhận màu xanh chanh."
+ "ver": "1.8.37",
+ "notes": "Sửa lỗi FARM NC/AUTO GLXH 'không nhận ra TTCN / màn nâng cấp': cách chụp ngầm (PrintWindow) trả về ảnh ĐEN với game hiện tại. Nay tool tự phát hiện ảnh đen và đổi sang cách chụp khác (cả cửa sổ, DC cửa sổ, hoặc chụp màn hình — khi đó cửa sổ tool tự ẩn khỏi ảnh chụp), ghi rõ trong log."
 }
