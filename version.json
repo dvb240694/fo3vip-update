@@ -1,4 +1,4 @@
 {
- "ver": "1.8.34",
- "notes": "FARM NC VIP 'Ưu tiên mua + cao': đọc đúng số + của từng thẻ (+2, +3, +4) để mua thẻ + cao nhất trước (bản cũ coi +2/+3/+4 như nhau nên mua dòng trên là +2). Tắt tiếng báo 'ding' của Windows trong lúc tool mở (đóng tool là bật lại), không ảnh hưởng tiếng game."
+ "ver": "1.8.35",
+ "notes": "Theo giao diện game mới (màu nhấn đổi từ vàng sang xanh chanh): FARM NC nhận đúng tab/nút/khung chọn màu mới; chọn Mùa không còn bấm lại làm đóng dropdown (nhận dropdown mở theo chữ các dòng mùa, chờ tới 1,5s); tự chuyển về tab con 'Tìm' nếu game đang mở 'DS cầu thủ'."
 }
