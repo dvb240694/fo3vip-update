@@ -1,4 +1,4 @@
 {
- "ver": "1.8.37",
- "notes": "Sửa lỗi FARM NC/AUTO GLXH 'không nhận ra TTCN / màn nâng cấp': cách chụp ngầm (PrintWindow) trả về ảnh ĐEN với game hiện tại. Nay tool tự phát hiện ảnh đen và đổi sang cách chụp khác (cả cửa sổ, DC cửa sổ, hoặc chụp màn hình — khi đó cửa sổ tool tự ẩn khỏi ảnh chụp), ghi rõ trong log."
+ "ver": "1.8.38",
+ "notes": "Sửa lỗi bấm Bắt đầu mà tool không vào TTCN, cứ báo 'nâng cấp thành công': vạch xanh chanh ở menu dưới của giao diện game mới bị nhận nhầm là biểu tượng kết quả nâng cấp. Nay bỏ qua vạch kẻ đó; log ghi rõ tên màn đang đứng."
 }
