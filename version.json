@@ -1,1 +1,1 @@
-{"ver": "1.8.40", "notes": "Giao diện xanh chanh: AUTO GLXH nhận nút Sẵn sàng/Tiếp, bảng nhiệm vụ, bảng chat, hộp Làm mới HĐ màu xanh chanh; ÉP MỤC TIÊU bấm Mua lại khi game bỏ qua lần bấm (trước đây dừng)."}
+{"ver": "1.8.41", "notes": "ÉP MỤC TIÊU/FARM NC: thấy dòng 'Đội đã đầy' là dừng mua ngay, sang Q.lý đội nâng cấp hết cặp rồi quay lại TTCN; đội vẫn đầy mà không còn cặp thì dừng."}
