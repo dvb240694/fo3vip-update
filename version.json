@@ -1,4 +1,4 @@
 {
- "ver": "1.8.38",
- "notes": "Sửa lỗi bấm Bắt đầu mà tool không vào TTCN, cứ báo 'nâng cấp thành công': vạch xanh chanh ở menu dưới của giao diện game mới bị nhận nhầm là biểu tượng kết quả nâng cấp. Nay bỏ qua vạch kẻ đó; log ghi rõ tên màn đang đứng."
+ "ver": "1.8.39",
+ "notes": "ÉP MỤC TIÊU / FARM NC: sửa lỗi chọn Mùa thất bại (mùa đang chọn bị game vẽ chữ mờ nên tool tưởng dropdown chưa mở, bấm lại làm đóng mất); tự bấm 'Tạo lại' xóa bộ lọc cũ game còn nhớ (Vị trí, Mùa...) trước khi tìm cầu thủ."
 }
