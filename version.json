@@ -1,4 +1,1 @@
-{
- "ver": "1.8.39",
- "notes": "ÉP MỤC TIÊU / FARM NC: sửa lỗi chọn Mùa thất bại (mùa đang chọn bị game vẽ chữ mờ nên tool tưởng dropdown chưa mở, bấm lại làm đóng mất); tự bấm 'Tạo lại' xóa bộ lọc cũ game còn nhớ (Vị trí, Mùa...) trước khi tìm cầu thủ."
-}
+{"ver": "1.8.40", "notes": "Giao diện xanh chanh: AUTO GLXH nhận nút Sẵn sàng/Tiếp, bảng nhiệm vụ, bảng chat, hộp Làm mới HĐ màu xanh chanh; ÉP MỤC TIÊU bấm Mua lại khi game bỏ qua lần bấm (trước đây dừng)."}
