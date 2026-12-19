@@ -1,1 +1,1 @@
-{"ver": "1.8.41", "notes": "ÉP MỤC TIÊU/FARM NC: thấy dòng 'Đội đã đầy' là dừng mua ngay, sang Q.lý đội nâng cấp hết cặp rồi quay lại TTCN; đội vẫn đầy mà không còn cặp thì dừng."}
+{"ver": "1.8.42", "notes": "Sửa lỗi không gõ được tên cầu thủ: mỗi lần thử lại vào lại TTCN từ đầu, kiểm tra trang TTCN đã mở, bấm ô tên 2 lần, kiểm tra chữ vào ô chắc hơn; ảnh lỗi luôn được lưu."}
