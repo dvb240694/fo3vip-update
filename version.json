@@ -1,1 +1,1 @@
-{"ver": "1.8.42", "notes": "Sửa lỗi không gõ được tên cầu thủ: mỗi lần thử lại vào lại TTCN từ đầu, kiểm tra trang TTCN đã mở, bấm ô tên 2 lần, kiểm tra chữ vào ô chắc hơn; ảnh lỗi luôn được lưu."}
+{"ver": "1.8.43", "notes": "Sửa lỗi không mở được 'Tìm d.s bán': nhận ra và đóng bảng 'Thông tin' cầu thủ (giao diện mới), không bấm lên tên cầu thủ, tắt thông báo game trước khi bấm, thử 5 lần, có ảnh lỗi."}
