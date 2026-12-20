@@ -1,1 +1,1 @@
-{"ver": "1.8.43", "notes": "Sửa lỗi không mở được 'Tìm d.s bán': nhận ra và đóng bảng 'Thông tin' cầu thủ (giao diện mới), không bấm lên tên cầu thủ, tắt thông báo game trước khi bấm, thử 5 lần, có ảnh lỗi."}
+{"ver": "1.8.44", "notes": "Tự nhận ra và đóng MỌI bảng che giữa màn có nút X vàng (So sánh cầu thủ, Thông tin...) trước khi vào TTCN / gõ tên / mở d.s bán."}
