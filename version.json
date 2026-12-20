@@ -1,1 +1,1 @@
-{"ver": "1.8.46", "notes": "Nâng cấp: thẻ +0 ghép với thẻ cùng tên bất kỳ trên màn (không chỉ dòng ngay dưới) — sửa lỗi báo không còn cặp khi danh sách xếp +0 lên đầu; log đọc từng dòng hiện đúng chữ."}
+{"ver": "1.8.47", "notes": "ÉP THẺ MỤC TIÊU mua nhanh hơn: nhận ra hộp mua đang chờ máy chủ (không còn mua lại/đếm thiếu), thẻ cuối không chờ 3s, game bỏ qua nút Mua thì bấm lại sau 1,3s, bỏ bước rê chuột thừa mỗi thẻ; log ⏱ ghi thời gian từng bước."}
