@@ -1,1 +1,1 @@
-{"ver": "1.8.45", "notes": "Sửa lỗi nâng cấp báo không có cặp dù còn nhiều thẻ +2 cùng tên: đọc số + trên ô thẻ chịu lệch vài pixel; đội đầy mà chưa ghép được thì vào lại trang nâng cấp kiểm tra thêm 1 lần; ghi log + ảnh lỗi khi không thấy cặp."}
+{"ver": "1.8.46", "notes": "Nâng cấp: thẻ +0 ghép với thẻ cùng tên bất kỳ trên màn (không chỉ dòng ngay dưới) — sửa lỗi báo không còn cặp khi danh sách xếp +0 lên đầu; log đọc từng dòng hiện đúng chữ."}
