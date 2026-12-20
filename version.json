@@ -1,1 +1,1 @@
-{"ver": "1.8.44", "notes": "Tự nhận ra và đóng MỌI bảng che giữa màn có nút X vàng (So sánh cầu thủ, Thông tin...) trước khi vào TTCN / gõ tên / mở d.s bán."}
+{"ver": "1.8.45", "notes": "Sửa lỗi nâng cấp báo không có cặp dù còn nhiều thẻ +2 cùng tên: đọc số + trên ô thẻ chịu lệch vài pixel; đội đầy mà chưa ghép được thì vào lại trang nâng cấp kiểm tra thêm 1 lần; ghi log + ảnh lỗi khi không thấy cặp."}
