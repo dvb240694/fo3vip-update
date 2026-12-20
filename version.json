@@ -1,1 +1,1 @@
-{"ver": "1.8.47", "notes": "ÉP THẺ MỤC TIÊU mua nhanh hơn: nhận ra hộp mua đang chờ máy chủ (không còn mua lại/đếm thiếu), thẻ cuối không chờ 3s, game bỏ qua nút Mua thì bấm lại sau 1,3s, bỏ bước rê chuột thừa mỗi thẻ; log ⏱ ghi thời gian từng bước."}
+{"ver": "1.8.48", "notes": "Nâng cấp thẻ: KHÔNG BAO GIỜ chọn thẻ bị KHÓA (có ổ khóa / không có ô tích ở cột Chọn), áp dụng cho mọi cách ghép kể cả thẻ +0 và FARM NC VIP."}
